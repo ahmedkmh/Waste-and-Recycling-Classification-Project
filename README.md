@@ -32,3 +32,6 @@ A unified Deep Learning pipeline comparing **5 architectures** (`MobileNetV2`, `
 - `frontend/index.html` — Reactive blue English dashboard (Home, Classify & Segregate with Drag & Drop + Webcam, Performance KPIs & Charts, Visual Charts & Quantization Table).
 - `models/` — Place trained `*_best.keras` and `*_quant.tflite` files here.
 - `docs/` — Automatically populated with `metrics.json` once notebooks finish evaluation.
+
+<!-- readme: contributors -start -->
+<!-- readme: contributors -end -->
