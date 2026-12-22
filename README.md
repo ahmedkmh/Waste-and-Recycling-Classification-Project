@@ -2,6 +2,11 @@
 
 A unified Deep Learning pipeline comparing **5 architectures** (`MobileNetV2`, `EfficientNetB0`, `ResNet50`, `DenseNet121`, `VGG16`) on a 6-class waste recycling dataset (`cardboard`, `glass`, `metal`, `paper`, `plastic`, `trash`), served through a **FastAPI** backend and a reactive blue **HTML/JS Dashboard**.
 
+## Contributers
+<a href="https://github.com/ahmedkmh/Waste-and-Recycling-Classification-Project/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=ahmedkmh/Waste-and-Recycling-Classification-Project" />
+</a>
+
 ## Quick Start (Windows `cmd` or PowerShell)
 
 1. Create & Activate a virtual environment:
