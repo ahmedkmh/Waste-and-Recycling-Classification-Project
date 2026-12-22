@@ -9,7 +9,7 @@ A unified Deep Learning pipeline comparing **5 architectures** (`MobileNetV2`, `
    python -m venv .venv
    .venv\Scripts\activate
    ```
-2. Install dependencies:
+2. Install Dependencies:
    ```cmd
    .venv\Scripts\python.exe -m pip install -r requirements.txt
    ```
