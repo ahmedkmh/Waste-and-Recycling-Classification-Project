@@ -4,7 +4,7 @@ A unified Deep Learning pipeline comparing **5 architectures** (`MobileNetV2`, `
 
 ## Quick Start (Windows `cmd` or PowerShell)
 
-1. Create & activate a virtual environment:
+1. Create & Activate a virtual environment:
    ```cmd
    python -m venv .venv
    .venv\Scripts\activate
