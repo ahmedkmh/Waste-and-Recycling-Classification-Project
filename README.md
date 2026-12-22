@@ -3,9 +3,8 @@
 A unified Deep Learning pipeline comparing **5 architectures** (`MobileNetV2`, `EfficientNetB0`, `ResNet50`, `DenseNet121`, `VGG16`) on a 6-class waste recycling dataset (`cardboard`, `glass`, `metal`, `paper`, `plastic`, `trash`), served through a **FastAPI** backend and a reactive blue **HTML/JS Dashboard**.
 
 ## Contributers
-<a href="https://github.com/ahmedkmh/Waste-and-Recycling-Classification-Project/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=ahmedkmh/Waste-and-Recycling-Classification-Project" />
-</a>
+<!-- readme: contributors -start -->
+<!-- readme: contributors -end -->
 
 ## Quick Start (Windows `cmd` or PowerShell)
 
@@ -32,47 +31,3 @@ A unified Deep Learning pipeline comparing **5 architectures** (`MobileNetV2`, `
 - `frontend/index.html` — Reactive blue English dashboard (Home, Classify & Segregate with Drag & Drop + Webcam, Performance KPIs & Charts, Visual Charts & Quantization Table).
 - `models/` — Place trained `*_best.keras` and `*_quant.tflite` files here.
 - `docs/` — Automatically populated with `metrics.json` once notebooks finish evaluation.
-
-<!-- readme: contributors -start -->
-<table>
-	<tbody>
-		<tr>
-            <td align="center">
-                <a href="https://github.com/ahmedkmh">
-                    <img src="https://avatars.githubusercontent.com/u/121353760?v=4" width="100;" alt="ahmedkmh"/>
-                    <br />
-                    <sub><b>Ahmed Khalid Mohamed</b></sub>
-                </a>
-            </td>
-            <td align="center">
-                <a href="https://github.com/01093447208mmmm-cloud">
-                    <img src="https://avatars.githubusercontent.com/u/282688269?v=4" width="100;" alt="01093447208mmmm-cloud"/>
-                    <br />
-                    <sub><b>01093447208mmmm-cloud</b></sub>
-                </a>
-            </td>
-            <td align="center">
-                <a href="https://github.com/ahmed12312345-netizen">
-                    <img src="https://avatars.githubusercontent.com/u/179490831?v=4" width="100;" alt="ahmed12312345-netizen"/>
-                    <br />
-                    <sub><b>Ahmed Safina</b></sub>
-                </a>
-            </td>
-            <td align="center">
-                <a href="https://github.com/ahmedibrahim2006-web">
-                    <img src="https://avatars.githubusercontent.com/u/194137565?v=4" width="100;" alt="ahmedibrahim2006-web"/>
-                    <br />
-                    <sub><b>Ahmed Ibrahim</b></sub>
-                </a>
-            </td>
-            <td align="center">
-                <a href="https://github.com/nanonady">
-                    <img src="https://avatars.githubusercontent.com/u/209986607?v=4" width="100;" alt="nanonady"/>
-                    <br />
-                    <sub><b>nanonady</b></sub>
-                </a>
-            </td>
-		</tr>
-	<tbody>
-</table>
-<!-- readme: contributors -end -->
