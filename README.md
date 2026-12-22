@@ -34,4 +34,45 @@ A unified Deep Learning pipeline comparing **5 architectures** (`MobileNetV2`, `
 - `docs/` — Automatically populated with `metrics.json` once notebooks finish evaluation.
 
 <!-- readme: contributors -start -->
+<table>
+	<tbody>
+		<tr>
+            <td align="center">
+                <a href="https://github.com/ahmedkmh">
+                    <img src="https://avatars.githubusercontent.com/u/121353760?v=4" width="100;" alt="ahmedkmh"/>
+                    <br />
+                    <sub><b>Ahmed Khalid Mohamed</b></sub>
+                </a>
+            </td>
+            <td align="center">
+                <a href="https://github.com/01093447208mmmm-cloud">
+                    <img src="https://avatars.githubusercontent.com/u/282688269?v=4" width="100;" alt="01093447208mmmm-cloud"/>
+                    <br />
+                    <sub><b>01093447208mmmm-cloud</b></sub>
+                </a>
+            </td>
+            <td align="center">
+                <a href="https://github.com/ahmed12312345-netizen">
+                    <img src="https://avatars.githubusercontent.com/u/179490831?v=4" width="100;" alt="ahmed12312345-netizen"/>
+                    <br />
+                    <sub><b>Ahmed Safina</b></sub>
+                </a>
+            </td>
+            <td align="center">
+                <a href="https://github.com/ahmedibrahim2006-web">
+                    <img src="https://avatars.githubusercontent.com/u/194137565?v=4" width="100;" alt="ahmedibrahim2006-web"/>
+                    <br />
+                    <sub><b>Ahmed Ibrahim</b></sub>
+                </a>
+            </td>
+            <td align="center">
+                <a href="https://github.com/nanonady">
+                    <img src="https://avatars.githubusercontent.com/u/209986607?v=4" width="100;" alt="nanonady"/>
+                    <br />
+                    <sub><b>nanonady</b></sub>
+                </a>
+            </td>
+		</tr>
+	<tbody>
+</table>
 <!-- readme: contributors -end -->
