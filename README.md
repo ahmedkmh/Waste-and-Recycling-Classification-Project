@@ -17,7 +17,7 @@ A unified Deep Learning pipeline comparing **5 architectures** (`MobileNetV2`, `
    ```cmd
    .venv\Scripts\python.exe -m uvicorn api.app:app --reload
    ```
-4. Open in browser:
+4. Open in Browser:
    - **Web Dashboard:** `http://127.0.0.1:8000`
    - **Swagger API Docs:** `http://127.0.0.1:8000/docs`
 
